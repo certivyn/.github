@@ -10,7 +10,7 @@ reproducible.
 |---|---|---|
 | [**ProtoScreen**](https://github.com/certivyn/protoscreen) | A clinical-trial eligibility screener on 3,500 synthetic patients, with equity and calibration evaluation. Shows the problem on one task. | Working pipeline and [live demo](https://protoscreen.streamlit.app) |
 | [**Concordyn**](https://github.com/certivyn/concordyn) | Measures how closely any clinical agent agrees with your reference answers, by subgroup, with confidence intervals; scores agent runs step by step; checks live runs with no gold label. | [![PyPI](https://img.shields.io/pypi/v/concordyn)](https://pypi.org/project/concordyn/) `pip install concordyn` · [live demo](https://concordyn.streamlit.app) |
-| [**Certivyn**](https://github.com/certivyn/certivyn) | The Measurement Gate: turns Concordyn's measurements into allow, refine or human review, with a recorded reason. A run gate for every live output and a release gate for every agent version; fails closed. | 0.1 in development: [install from GitHub](https://github.com/certivyn/certivyn#try-it), 85 tests on Windows, macOS and Linux |
+| [**Certivyn**](https://github.com/certivyn/certivyn) | The Measurement Gate: turns Concordyn's measurements into allow, refine or human review, with a recorded reason. A run gate for every live output and a release gate for every agent version; fails closed. | [![PyPI](https://img.shields.io/pypi/v/certivyn)](https://pypi.org/project/certivyn/) `pip install certivyn` |
 
 **How they fit:** ProtoScreen showed the problem on one task → Concordyn measures it for any
 agent → Certivyn acts on the measurement.
