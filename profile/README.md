@@ -49,8 +49,8 @@ Certivyn grows in layers, each added only after the one before it is proven:
 
 | Release | Adds |
 |---|---|
-| **0.1** (out now) | The Measurement Gate: run gate, release gate, policies, command line, MCP server |
-| 0.2 | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
+| **0.1** (released) | The Measurement Gate: run gate, release gate, policies, command line, MCP server |
+| **0.2** (out now) | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
 | 0.3 | Orchestration: a supervisor and a critic that send runs back with what to fix |
 | 0.4 | Memory with sources, retention rules and an audit trail |
 | 0.5+ | Domain modules, starting with code migration and research |
