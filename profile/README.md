@@ -45,13 +45,13 @@ needs no API key.
 
 ### What comes next
 
-Certivyn grows in layers, each added only after the one before it is proven:
+Certivyn grows in layers, each added only after the one before it is released and tested:
 
 | Release | Adds |
 |---|---|
 | **0.1** (released) | The Measurement Gate: run gate, release gate, policies, command line, MCP server |
-| **0.2** (out now) | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
-| 0.3 | Orchestration: a supervisor and a critic that send runs back with what to fix |
+| **0.2** (released) | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
+| **0.3** (out now) | Orchestration: a supervisor runs the loop, a critic says what to fix, and a run can wait for a person to decide. The critic's advice has [not been shown to make agents better](https://github.com/certivyn/certivyn/tree/main/experiments/critic_comparison) |
 | 0.4 | Memory with sources, retention rules and an audit trail |
 | 0.5+ | Domain modules, starting with code migration and research |
 
