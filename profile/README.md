@@ -34,12 +34,26 @@ find exactly what was planted, counted separately from its own code.
 In your browser, no install: **[concordyn.streamlit.app](https://concordyn.streamlit.app)**. Or on your own computer:
 
 ```bash
-pip install concordyn
-concordyn list
+pip install certivyn          # brings Concordyn with it
 concordyn run eligibility-screening-t2d-synthetic-v1 template --md report.md
+certivyn gate-release --pack eligibility-screening-t2d-synthetic-v1 template --policy eligibility-screener --explain
 ```
 
-The reference packs come with the package, so this works offline and needs no API key.
+The first command measures the screener; the second decides whether it may go live (it may not:
+it must be fixed first). The reference packs come with the packages, so this works offline and
+needs no API key.
+
+### What comes next
+
+Certivyn grows in layers, each added only after the one before it is proven:
+
+| Release | Adds |
+|---|---|
+| **0.1** (out now) | The Measurement Gate: run gate, release gate, policies, command line, MCP server |
+| 0.2 | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
+| 0.3 | Orchestration: a supervisor and a critic that send runs back with what to fix |
+| 0.4 | Memory with sources, retention rules and an audit trail |
+| 0.5+ | Domain modules, starting with code migration and research |
 
 ### What's open
 
