@@ -39,8 +39,8 @@ concordyn run eligibility-screening-t2d-synthetic-v1 template --md report.md
 certivyn gate-release --pack eligibility-screening-t2d-synthetic-v1 template --policy eligibility-screener --explain
 ```
 
-The first command measures the screener; the second decides whether it may go live (it may not:
-it must be fixed first). The reference packs come with the packages, so this works offline and
+`concordyn run` measures the screener; `certivyn gate-release` decides whether it may go live (it may
+not: it must be fixed first). The reference packs come with the packages, so this works offline and
 needs no API key.
 
 ### What comes next
