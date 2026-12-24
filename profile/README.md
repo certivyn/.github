@@ -51,7 +51,7 @@ Certivyn grows in layers, each added only after the one before it is released an
 |---|---|
 | **0.1** (released) | The Measurement Gate: run gate, release gate, policies, command line, MCP server |
 | **0.2** (released) | Run history: a result store where each decision is chained to the one before it, so changes show; monitoring over time; access control |
-| **0.3** (released) | Orchestration: a supervisor runs the loop, a critic says what to fix, and a run can wait for a person to decide. The critic's advice has [not been shown to make agents better](https://github.com/certivyn/certivyn/tree/main/experiments/critic_comparison) |
+| **0.3** (released) | Orchestration: a supervisor runs the loop, a critic says what to fix, and a run can wait for a person to decide. Whether the critic’s advice improves agents is [not known yet](https://github.com/certivyn/certivyn/tree/main/experiments/critic_comparison): in two pilots, too few runs were sent back to tell |
 | **0.4** (out now) | [Memory](https://github.com/certivyn/certivyn/blob/main/docs/memory.md): facts an agent may keep between runs, each with its exact quote and an end date. Forgetting removes the text, and a log keeps every use |
 | 0.5+ | Domain modules, starting with code migration and research |
 
